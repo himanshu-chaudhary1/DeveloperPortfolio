@@ -1,0 +1,47 @@
+total 16
+drwxr-x--- 16 ubuntu ubuntu  400 Dec  3 14:03 .
+drwxr-xr-x  1 root   root     80 Dec  3 13:52 ..
+-rw-r--r--  1 ubuntu ubuntu  220 Dec  3 13:49 .bash_logout
+-rw-r--r--  1 ubuntu ubuntu 3771 Dec  3 13:49 .bashrc
+drwx------ 14 ubuntu ubuntu  300 Dec  3 14:04 .cache
+drwxr-xr-x 12 ubuntu ubuntu  320 Dec  3 13:56 .config
+-rw-rw-r--  1 ubuntu ubuntu   60 Dec  3 14:03 .gitconfig
+drwx------  2 ubuntu ubuntu   40 Dec  3 13:49 .gvfs
+drwx------  4 ubuntu ubuntu   80 Dec  3 13:54 .local
+-rw-r--r--  1 ubuntu ubuntu  807 Dec  3 13:49 .profile
+drwxr-xr-x  2 ubuntu ubuntu   60 Dec  3 13:49 Desktop
+drwxrwxr-x  9 ubuntu ubuntu  240 Dec  3 14:07 DeveloperPortfolio
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 13:54 Documents
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 13:54 Downloads
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 13:54 Music
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 13:54 Pictures
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 13:54 Public
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 13:54 Templates
+drwxr-xr-x  2 ubuntu ubuntu   40 Dec  3 13:54 Videos
+drwx------  5 ubuntu ubuntu  100 Dec  3 13:55 snap
+===== RUNNING PROCESSES =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  1.5  0.2  26500 17736 ?        Ss   13:49   0:31 /sbin/init --- splash
+root           2  0.0  0.0      0     0 ?        S    13:49   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    13:49   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   13:49   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   13:49   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   13:49   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   13:49   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   13:49   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   13:49   0:00 [kworker/0:0H-kblockd]
+===== DISK USAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           794M  3.8M  790M   1% /run
+efivarfs        256K   46K  206K  19% /sys/firmware/efi/efivars
+/dev/sr0        6.1G  6.1G     0 100% /cdrom
+/cow            3.9G  308M  3.6G   8% /
+tmpfs           3.9G  8.0K  3.9G   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.9G   64K  3.9G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           794M  108K  794M   1% /run/user/1000
+===== MEMORY USAGE =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       1.8Gi       459Mi       364Mi       6.1Gi       6.0Gi
+Swap:             0B          0B          0B
