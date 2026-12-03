@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himanshu | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #111827;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .hero h3 {
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #cbd5e1;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 11px 22px;
+            margin-top: 22px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #0369a1;
+        }
+
+        h2.section-title {
+            color: #38bdf8;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .about p {
+            color: #cbd5e1;
+            max-width: 850px;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 22px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .card a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .roadmap p, .contact p {
+            color: #cbd5e1;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            section {
+                padding: 45px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Himanshu</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#roadmap">Roadmap</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h3>Hello, I'm</h3>
+        <h1>Himanshu</h1>
+        <h3>Computer Science Engineering Student</h3>
+
+        <p>
+            I am pursuing B.Tech in Computer Science and Engineering
+            (AI & ML) at K.R. Mangalam University.
+            I am interested in programming, software development,
+            and full-stack web development.
+        </p>
+
+        <a href="Portfolio/resume.pdf" class="btn" download>
+            Download Resume
+        </a>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            I am a first-year B.Tech CSE (AI & ML) student at
+            K.R. Mangalam University. I enjoy learning programming,
+            exploring Linux, working with Git and GitHub, and
+            developing practical projects.
+
+            My goal is to become a skilled software developer
+            and build useful technology solutions.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills">
+            <div class="card">
+                <h3>Python</h3>
+                <p>Programming fundamentals and problem solving.</p>
+            </div>
+
+            <div class="card">
+                <h3>HTML & CSS</h3>
+                <p>Creating and styling responsive web pages.</p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Learning interactive web development.</p>
+            </div>
+
+            <div class="card">
+                <h3>Linux & Bash</h3>
+                <p>Linux commands and shell scripting.</p>
+            </div>
+
+            <div class="card">
+                <h3>Git & GitHub</h3>
+                <p>Version control and project management.</p>
+            </div>
+
+            <div class="card">
+                <h3>API Basics</h3>
+                <p>Working with REST APIs, curl and JSON.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects">
+            <div class="card">
+                <h3>DeveloperPortfolio</h3>
+                <p>
+                    A personal portfolio showcasing my technical
+                    skills, Linux work, shell scripts, API tasks,
+                    resume and career roadmap.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>EduVanta</h3>
+                <p>
+                    An online learning platform with courses,
+                    dashboard, quiz and interactive features.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Digital Eye</h3>
+                <p>
+                    A wearable obstacle detection system concept
+                    designed to support visually impaired people.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="roadmap" id="roadmap">
+        <h2 class="section-title">Career Roadmap</h2>
+
+        <p><strong>Course:</strong> B.Tech CSE (AI & ML)</p>
+        <p><strong>University:</strong> K.R. Mangalam University</p>
+        <p><strong>Duration:</strong> 2026–2030</p>
+        <p><strong>Career Track:</strong> Software / Full-Stack Development</p>
+
+        <a href="Portfolio/learning_roadmap.md" class="btn">
+            View Learning Roadmap
+        </a>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:pawarhimanshu168@gmail.com">
+                pawarhimanshu168@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/himanshu-chaudhary1" target="_blank">
+                Visit GitHub Profile
+            </a>
+        </p>
+
+        <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/himanshu-chaudhary-13a778452/"
+               target="_blank">
+                Visit LinkedIn Profile
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Himanshu | Developer Portfolio</p>
+    </footer>
+
+</body>
+</html>
