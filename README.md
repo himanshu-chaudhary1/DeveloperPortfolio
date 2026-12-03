@@ -82,3 +82,11 @@ DeveloperPortfolio/
 **Course:** B.Tech CSE (AI & ML)
 
 **University:** K.R. Mangalam University
+
+## Screenshots
+
+- [Backup Script Demo](Screenshots/backup_demo.png)
+- [GitHub Profile](Screenshots/github_profile.png)
+- [GitHub Profile - Second View](Screenshots/github_profile_second.png)
+- [LinkedIn Profile](Screenshots/linkedin_profile.png)
+- [LinkedIn Profile - Second View](Screenshots/linkedin_profile_second.png)
