@@ -1,0 +1,23 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Himanshu
+Roll Number: 2601730127
+Date: Thu Dec  3 14:34:02 UTC 2026
+
+----- CPU INFORMATION -----
+CPU(s):                                  4
+Model name:                              Intel Core Processor (Broadwell)
+
+----- MEMORY INFORMATION -----
+               total        used        free      shared  buff/cache   available
+Total Memory: 7.7Gi
+Used Memory: 1.8Gi
+
+----- TOP 3 CPU PROCESSES -----
+USER         PID %CPU %MEM COMMAND
+ubuntu      3418 17.9  4.6 gnome-shell
+ubuntu      7120  7.7  5.1 ptyxis
+ubuntu      3829  2.4  0.1 ibus-daemon
+
+Report generated successfully.
